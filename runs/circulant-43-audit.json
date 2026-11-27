@@ -1,0 +1,74 @@
+{
+  "order": 43,
+  "normalization": "nonempty distance sets containing 1; representatives can repeat",
+  "size10_sha256": "da826e3ccf9778afe7dfc092e551f8e88ff63192a1348069e632da4f178b29b0",
+  "size11_sha256": "54fa409ea389460a2d39f9a1a6bf64b1343e5776dfedc3f3f4b0405986be6a5d",
+  "nonempty_distance_sets": 1048576,
+  "records_size11": {
+    "free_set": 24922,
+    "k4": 1023649,
+    "unresolved": 5
+  },
+  "exactly_ten_triangle_free_graphs": [
+    {
+      "distance_mask": 81961,
+      "distances": [
+        1,
+        4,
+        6,
+        15,
+        17
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 5452
+    },
+    {
+      "distance_mask": 279105,
+      "distances": [
+        1,
+        7,
+        10,
+        15,
+        19
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 3905
+    },
+    {
+      "distance_mask": 524585,
+      "distances": [
+        1,
+        4,
+        6,
+        9,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 5517
+    },
+    {
+      "distance_mask": 529425,
+      "distances": [
+        1,
+        5,
+        11,
+        13,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 3461
+    },
+    {
+      "distance_mask": 541761,
+      "distances": [
+        1,
+        7,
+        11,
+        15,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 3854
+    }
+  ]
+}

@@ -1,0 +1,458 @@
+{
+  "order": 37,
+  "normalization": "nonempty distance sets containing 1; representatives can repeat",
+  "size10_sha256": "d05af88bc078eebe158f981f937b476a30573e63991bd1a1880a770ebd34d8b2",
+  "size11_sha256": "fc04052b2edaadcd7739a7a63de3663efcb9640064521852a7089d42e4aa9062",
+  "nonempty_distance_sets": 131072,
+  "records_size11": {
+    "free_set": 5925,
+    "k4": 125108,
+    "unresolved": 39
+  },
+  "exactly_ten_triangle_free_graphs": [
+    {
+      "distance_mask": 1185,
+      "distances": [
+        1,
+        6,
+        8,
+        11
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1834
+    },
+    {
+      "distance_mask": 2117,
+      "distances": [
+        1,
+        3,
+        7,
+        12
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1812
+    },
+    {
+      "distance_mask": 2569,
+      "distances": [
+        1,
+        4,
+        10,
+        12
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1395
+    },
+    {
+      "distance_mask": 2625,
+      "distances": [
+        1,
+        7,
+        10,
+        12
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1435
+    },
+    {
+      "distance_mask": 2633,
+      "distances": [
+        1,
+        4,
+        7,
+        10,
+        12
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 591
+    },
+    {
+      "distance_mask": 4137,
+      "distances": [
+        1,
+        4,
+        6,
+        13
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 2033
+    },
+    {
+      "distance_mask": 4385,
+      "distances": [
+        1,
+        6,
+        9,
+        13
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1925
+    },
+    {
+      "distance_mask": 8737,
+      "distances": [
+        1,
+        6,
+        10,
+        14
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1820
+    },
+    {
+      "distance_mask": 16425,
+      "distances": [
+        1,
+        4,
+        6,
+        15
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 2588
+    },
+    {
+      "distance_mask": 16905,
+      "distances": [
+        1,
+        4,
+        10,
+        15
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1502
+    },
+    {
+      "distance_mask": 20489,
+      "distances": [
+        1,
+        4,
+        13,
+        15
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1726
+    },
+    {
+      "distance_mask": 20521,
+      "distances": [
+        1,
+        4,
+        6,
+        13,
+        15
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 850
+    },
+    {
+      "distance_mask": 21001,
+      "distances": [
+        1,
+        4,
+        10,
+        13,
+        15
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 631
+    },
+    {
+      "distance_mask": 32837,
+      "distances": [
+        1,
+        3,
+        7,
+        16
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1745
+    },
+    {
+      "distance_mask": 33029,
+      "distances": [
+        1,
+        3,
+        9,
+        16
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1449
+    },
+    {
+      "distance_mask": 33797,
+      "distances": [
+        1,
+        3,
+        11,
+        16
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1602
+    },
+    {
+      "distance_mask": 33857,
+      "distances": [
+        1,
+        7,
+        11,
+        16
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1186
+    },
+    {
+      "distance_mask": 33861,
+      "distances": [
+        1,
+        3,
+        7,
+        11,
+        16
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 527
+    },
+    {
+      "distance_mask": 34053,
+      "distances": [
+        1,
+        3,
+        9,
+        11,
+        16
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 512
+    },
+    {
+      "distance_mask": 34881,
+      "distances": [
+        1,
+        7,
+        12,
+        16
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1304
+    },
+    {
+      "distance_mask": 34885,
+      "distances": [
+        1,
+        3,
+        7,
+        12,
+        16
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 650
+    },
+    {
+      "distance_mask": 35393,
+      "distances": [
+        1,
+        7,
+        10,
+        12,
+        16
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 415
+    },
+    {
+      "distance_mask": 36897,
+      "distances": [
+        1,
+        6,
+        13,
+        16
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1508
+    },
+    {
+      "distance_mask": 36905,
+      "distances": [
+        1,
+        4,
+        6,
+        13,
+        16
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 590
+    },
+    {
+      "distance_mask": 37121,
+      "distances": [
+        1,
+        9,
+        13,
+        16
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1179
+    },
+    {
+      "distance_mask": 37153,
+      "distances": [
+        1,
+        6,
+        9,
+        13,
+        16
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 674
+    },
+    {
+      "distance_mask": 65577,
+      "distances": [
+        1,
+        4,
+        6,
+        17
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 2298
+    },
+    {
+      "distance_mask": 65617,
+      "distances": [
+        1,
+        5,
+        7,
+        17
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1845
+    },
+    {
+      "distance_mask": 65809,
+      "distances": [
+        1,
+        5,
+        9,
+        17
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1932
+    },
+    {
+      "distance_mask": 65825,
+      "distances": [
+        1,
+        6,
+        9,
+        17
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1949
+    },
+    {
+      "distance_mask": 65833,
+      "distances": [
+        1,
+        4,
+        6,
+        9,
+        17
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 919
+    },
+    {
+      "distance_mask": 65873,
+      "distances": [
+        1,
+        5,
+        7,
+        9,
+        17
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 711
+    },
+    {
+      "distance_mask": 66625,
+      "distances": [
+        1,
+        7,
+        11,
+        17
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1473
+    },
+    {
+      "distance_mask": 66641,
+      "distances": [
+        1,
+        5,
+        7,
+        11,
+        17
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 849
+    },
+    {
+      "distance_mask": 69649,
+      "distances": [
+        1,
+        5,
+        13,
+        17
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1653
+    },
+    {
+      "distance_mask": 69889,
+      "distances": [
+        1,
+        9,
+        13,
+        17
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1881
+    },
+    {
+      "distance_mask": 69905,
+      "distances": [
+        1,
+        5,
+        9,
+        13,
+        17
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1084
+    },
+    {
+      "distance_mask": 69921,
+      "distances": [
+        1,
+        6,
+        9,
+        13,
+        17
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 793
+    },
+    {
+      "distance_mask": 81961,
+      "distances": [
+        1,
+        4,
+        6,
+        15,
+        17
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 897
+    }
+  ]
+}

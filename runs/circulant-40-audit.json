@@ -1,0 +1,1166 @@
+{
+  "order": 40,
+  "normalization": "all nonempty distance sets",
+  "size10_sha256": "d7981c0c241e1c5c061ed73e1e41681917cfe64fd84053df309610ef0215c5ef",
+  "size11_sha256": "0c612c51a37eed8fae0fee8dd5c687760cede38efd3e798d120dbf783b0a153c",
+  "nonempty_distance_sets": 1048575,
+  "records_size11": {
+    "free_set": 38434,
+    "k4": 1010045,
+    "unresolved": 96
+  },
+  "exactly_ten_triangle_free_graphs": [
+    {
+      "distance_mask": 1488,
+      "distances": [
+        5,
+        7,
+        8,
+        9,
+        11
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1073
+    },
+    {
+      "distance_mask": 3266,
+      "distances": [
+        2,
+        7,
+        8,
+        11,
+        12
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1149
+    },
+    {
+      "distance_mask": 3848,
+      "distances": [
+        4,
+        9,
+        10,
+        11,
+        12
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1468
+    },
+    {
+      "distance_mask": 4548,
+      "distances": [
+        3,
+        7,
+        8,
+        9,
+        13
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1172
+    },
+    {
+      "distance_mask": 5409,
+      "distances": [
+        1,
+        6,
+        9,
+        11,
+        13
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1239
+    },
+    {
+      "distance_mask": 6530,
+      "distances": [
+        2,
+        8,
+        9,
+        12,
+        13
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1114
+    },
+    {
+      "distance_mask": 6728,
+      "distances": [
+        4,
+        7,
+        10,
+        12,
+        13
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1311
+    },
+    {
+      "distance_mask": 7236,
+      "distances": [
+        3,
+        7,
+        11,
+        12,
+        13
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 984
+    },
+    {
+      "distance_mask": 7440,
+      "distances": [
+        5,
+        9,
+        11,
+        12,
+        13
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1303
+    },
+    {
+      "distance_mask": 19776,
+      "distances": [
+        7,
+        9,
+        11,
+        12,
+        15
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1317
+    },
+    {
+      "distance_mask": 20553,
+      "distances": [
+        1,
+        4,
+        7,
+        13,
+        15
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1495
+    },
+    {
+      "distance_mask": 21888,
+      "distances": [
+        8,
+        9,
+        11,
+        13,
+        15
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1465
+    },
+    {
+      "distance_mask": 24722,
+      "distances": [
+        2,
+        5,
+        8,
+        14,
+        15
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1177
+    },
+    {
+      "distance_mask": 34053,
+      "distances": [
+        1,
+        3,
+        9,
+        11,
+        16
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1363
+    },
+    {
+      "distance_mask": 36905,
+      "distances": [
+        1,
+        4,
+        6,
+        13,
+        16
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1180
+    },
+    {
+      "distance_mask": 36945,
+      "distances": [
+        1,
+        5,
+        7,
+        13,
+        16
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1636
+    },
+    {
+      "distance_mask": 41228,
+      "distances": [
+        3,
+        4,
+        9,
+        14,
+        16
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1068
+    },
+    {
+      "distance_mask": 49202,
+      "distances": [
+        2,
+        5,
+        6,
+        15,
+        16
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1463
+    },
+    {
+      "distance_mask": 66588,
+      "distances": [
+        3,
+        4,
+        5,
+        11,
+        17
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 2360
+    },
+    {
+      "distance_mask": 66630,
+      "distances": [
+        2,
+        3,
+        7,
+        11,
+        17
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1313
+    },
+    {
+      "distance_mask": 66825,
+      "distances": [
+        1,
+        4,
+        9,
+        11,
+        17
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1112
+    },
+    {
+      "distance_mask": 67653,
+      "distances": [
+        1,
+        3,
+        7,
+        12,
+        17
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1328
+    },
+    {
+      "distance_mask": 68108,
+      "distances": [
+        3,
+        4,
+        10,
+        12,
+        17
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1356
+    },
+    {
+      "distance_mask": 69765,
+      "distances": [
+        1,
+        3,
+        8,
+        13,
+        17
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1334
+    },
+    {
+      "distance_mask": 69894,
+      "distances": [
+        2,
+        3,
+        9,
+        13,
+        17
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1459
+    },
+    {
+      "distance_mask": 70848,
+      "distances": [
+        7,
+        8,
+        11,
+        13,
+        17
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 759
+    },
+    {
+      "distance_mask": 72000,
+      "distances": [
+        7,
+        9,
+        12,
+        13,
+        17
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 730
+    },
+    {
+      "distance_mask": 82188,
+      "distances": [
+        3,
+        4,
+        9,
+        15,
+        17
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1204
+    },
+    {
+      "distance_mask": 98580,
+      "distances": [
+        3,
+        5,
+        9,
+        16,
+        17
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1393
+    },
+    {
+      "distance_mask": 107528,
+      "distances": [
+        4,
+        11,
+        14,
+        16,
+        17
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 578
+    },
+    {
+      "distance_mask": 115716,
+      "distances": [
+        3,
+        11,
+        15,
+        16,
+        17
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 665
+    },
+    {
+      "distance_mask": 133253,
+      "distances": [
+        1,
+        3,
+        8,
+        12,
+        18
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1165
+    },
+    {
+      "distance_mask": 135237,
+      "distances": [
+        1,
+        3,
+        7,
+        13,
+        18
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1314
+    },
+    {
+      "distance_mask": 147632,
+      "distances": [
+        5,
+        6,
+        8,
+        15,
+        18
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1086
+    },
+    {
+      "distance_mask": 188432,
+      "distances": [
+        5,
+        14,
+        15,
+        16,
+        18
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 662
+    },
+    {
+      "distance_mask": 262473,
+      "distances": [
+        1,
+        4,
+        7,
+        9,
+        19
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1382
+    },
+    {
+      "distance_mask": 263436,
+      "distances": [
+        3,
+        4,
+        9,
+        11,
+        19
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1125
+    },
+    {
+      "distance_mask": 263520,
+      "distances": [
+        6,
+        7,
+        9,
+        11,
+        19
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1141
+    },
+    {
+      "distance_mask": 264213,
+      "distances": [
+        1,
+        3,
+        5,
+        12,
+        19
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 2418
+    },
+    {
+      "distance_mask": 264713,
+      "distances": [
+        1,
+        4,
+        10,
+        12,
+        19
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1464
+    },
+    {
+      "distance_mask": 266328,
+      "distances": [
+        4,
+        5,
+        7,
+        13,
+        19
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1649
+    },
+    {
+      "distance_mask": 267273,
+      "distances": [
+        1,
+        4,
+        11,
+        13,
+        19
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1009
+    },
+    {
+      "distance_mask": 270597,
+      "distances": [
+        1,
+        3,
+        9,
+        14,
+        19
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1196
+    },
+    {
+      "distance_mask": 278661,
+      "distances": [
+        1,
+        3,
+        8,
+        15,
+        19
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1219
+    },
+    {
+      "distance_mask": 295016,
+      "distances": [
+        4,
+        6,
+        7,
+        16,
+        19
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 858
+    },
+    {
+      "distance_mask": 296001,
+      "distances": [
+        1,
+        7,
+        11,
+        16,
+        19
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 824
+    },
+    {
+      "distance_mask": 299265,
+      "distances": [
+        1,
+        9,
+        13,
+        16,
+        19
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 688
+    },
+    {
+      "distance_mask": 315456,
+      "distances": [
+        7,
+        13,
+        15,
+        16,
+        19
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 632
+    },
+    {
+      "distance_mask": 327825,
+      "distances": [
+        1,
+        5,
+        8,
+        17,
+        19
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1432
+    },
+    {
+      "distance_mask": 327876,
+      "distances": [
+        3,
+        7,
+        8,
+        17,
+        19
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 819
+    },
+    {
+      "distance_mask": 333828,
+      "distances": [
+        3,
+        12,
+        13,
+        17,
+        19
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 576
+    },
+    {
+      "distance_mask": 336897,
+      "distances": [
+        1,
+        11,
+        14,
+        17,
+        19
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 600
+    },
+    {
+      "distance_mask": 346113,
+      "distances": [
+        1,
+        12,
+        15,
+        17,
+        19
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 742
+    },
+    {
+      "distance_mask": 361728,
+      "distances": [
+        9,
+        11,
+        16,
+        17,
+        19
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 540
+    },
+    {
+      "distance_mask": 460928,
+      "distances": [
+        8,
+        12,
+        17,
+        18,
+        19
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 594
+    },
+    {
+      "distance_mask": 462912,
+      "distances": [
+        7,
+        13,
+        17,
+        18,
+        19
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 676
+    },
+    {
+      "distance_mask": 524486,
+      "distances": [
+        2,
+        3,
+        7,
+        8,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 3295
+    },
+    {
+      "distance_mask": 524585,
+      "distances": [
+        1,
+        4,
+        6,
+        9,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 3716
+    },
+    {
+      "distance_mask": 524690,
+      "distances": [
+        2,
+        5,
+        8,
+        9,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 2427
+    },
+    {
+      "distance_mask": 525536,
+      "distances": [
+        6,
+        7,
+        8,
+        11,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 2106
+    },
+    {
+      "distance_mask": 527378,
+      "distances": [
+        2,
+        5,
+        11,
+        12,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 2370
+    },
+    {
+      "distance_mask": 528440,
+      "distances": [
+        4,
+        5,
+        6,
+        13,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 3320
+    },
+    {
+      "distance_mask": 528800,
+      "distances": [
+        6,
+        8,
+        9,
+        13,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1675
+    },
+    {
+      "distance_mask": 530438,
+      "distances": [
+        2,
+        3,
+        12,
+        13,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 2914
+    },
+    {
+      "distance_mask": 532508,
+      "distances": [
+        3,
+        4,
+        5,
+        14,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 2660
+    },
+    {
+      "distance_mask": 532613,
+      "distances": [
+        1,
+        3,
+        8,
+        14,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 2526
+    },
+    {
+      "distance_mask": 532745,
+      "distances": [
+        1,
+        4,
+        9,
+        14,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 2827
+    },
+    {
+      "distance_mask": 540776,
+      "distances": [
+        4,
+        6,
+        7,
+        15,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 2165
+    },
+    {
+      "distance_mask": 541826,
+      "distances": [
+        2,
+        8,
+        11,
+        15,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1649
+    },
+    {
+      "distance_mask": 542978,
+      "distances": [
+        2,
+        9,
+        12,
+        15,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 2203
+    },
+    {
+      "distance_mask": 557168,
+      "distances": [
+        5,
+        6,
+        7,
+        16,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1648
+    },
+    {
+      "distance_mask": 557318,
+      "distances": [
+        2,
+        3,
+        9,
+        16,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 2483
+    },
+    {
+      "distance_mask": 558113,
+      "distances": [
+        1,
+        6,
+        11,
+        16,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 2636
+    },
+    {
+      "distance_mask": 566273,
+      "distances": [
+        1,
+        11,
+        14,
+        16,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1383
+    },
+    {
+      "distance_mask": 577568,
+      "distances": [
+        6,
+        13,
+        15,
+        16,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 948
+    },
+    {
+      "distance_mask": 581636,
+      "distances": [
+        3,
+        14,
+        15,
+        16,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1142
+    },
+    {
+      "distance_mask": 591938,
+      "distances": [
+        2,
+        7,
+        12,
+        17,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 3006
+    },
+    {
+      "distance_mask": 594050,
+      "distances": [
+        2,
+        8,
+        13,
+        17,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1619
+    },
+    {
+      "distance_mask": 614408,
+      "distances": [
+        4,
+        14,
+        15,
+        17,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1031
+    },
+    {
+      "distance_mask": 623618,
+      "distances": [
+        2,
+        11,
+        16,
+        17,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1132
+    },
+    {
+      "distance_mask": 630800,
+      "distances": [
+        5,
+        14,
+        16,
+        17,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1060
+    },
+    {
+      "distance_mask": 655505,
+      "distances": [
+        1,
+        5,
+        8,
+        18,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 2041
+    },
+    {
+      "distance_mask": 655556,
+      "distances": [
+        3,
+        7,
+        8,
+        18,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 2143
+    },
+    {
+      "distance_mask": 661508,
+      "distances": [
+        3,
+        12,
+        13,
+        18,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1311
+    },
+    {
+      "distance_mask": 673793,
+      "distances": [
+        1,
+        12,
+        15,
+        18,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1210
+    },
+    {
+      "distance_mask": 692225,
+      "distances": [
+        1,
+        13,
+        16,
+        18,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1245
+    },
+    {
+      "distance_mask": 723008,
+      "distances": [
+        7,
+        12,
+        17,
+        18,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1189
+    },
+    {
+      "distance_mask": 725120,
+      "distances": [
+        8,
+        13,
+        17,
+        18,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1249
+    },
+    {
+      "distance_mask": 787496,
+      "distances": [
+        4,
+        6,
+        11,
+        19,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 2151
+    },
+    {
+      "distance_mask": 795656,
+      "distances": [
+        4,
+        11,
+        14,
+        19,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1357
+    },
+    {
+      "distance_mask": 819488,
+      "distances": [
+        6,
+        9,
+        16,
+        19,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1107
+    },
+    {
+      "distance_mask": 827648,
+      "distances": [
+        9,
+        14,
+        16,
+        19,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1228
+    },
+    {
+      "distance_mask": 860288,
+      "distances": [
+        8,
+        14,
+        17,
+        19,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1163
+    },
+    {
+      "distance_mask": 919568,
+      "distances": [
+        5,
+        12,
+        18,
+        19,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1319
+    },
+    {
+      "distance_mask": 934016,
+      "distances": [
+        8,
+        15,
+        18,
+        19,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1342
+    },
+    {
+      "distance_mask": 950336,
+      "distances": [
+        7,
+        16,
+        18,
+        19,
+        20
+      ],
+      "beta": 10,
+      "independent_set_search_nodes": 1569
+    }
+  ]
+}
